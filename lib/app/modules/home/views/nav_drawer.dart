@@ -88,6 +88,7 @@ class NavDrawer extends StatelessWidget {
                   currentLanguage: homeController.selectedLanguage.value,
                 ).sentences.navDrawerProfile,
                 onTap: () {
+                  Scaffold.of(context).closeDrawer();
                   Get.toNamed(Routes.PROFILE);
                 },
               ),
@@ -102,6 +103,7 @@ class NavDrawer extends StatelessWidget {
                     currentLanguage: homeController.selectedLanguage.value,
                   ).sentences.navDrawerStatistics,
                   onTap: () {
+                    Scaffold.of(context).closeDrawer();
                     Get.toNamed(Routes.REPORTS);
                   },
                 ),
@@ -117,6 +119,7 @@ class NavDrawer extends StatelessWidget {
                     currentLanguage: homeController.selectedLanguage.value,
                   ).sentences.navDrawerStatistics,
                   onTap: () {
+                    Scaffold.of(context).closeDrawer();
                     Get.to(() => ReportsHomeTaskc());
                   },
                 ),
@@ -132,6 +135,7 @@ class NavDrawer extends StatelessWidget {
                     currentLanguage: homeController.selectedLanguage.value,
                   ).sentences.navDrawerStatistics,
                   onTap: () {
+                    Scaffold.of(context).closeDrawer();
                     Get.to(() => ReportsHomeReplica());
                   },
                 ),
@@ -144,6 +148,7 @@ class NavDrawer extends StatelessWidget {
                   currentLanguage: homeController.selectedLanguage.value,
                 ).sentences.navDrawerAbout,
                 onTap: () {
+                  Scaffold.of(context).closeDrawer();
                   Get.toNamed(Routes.ABOUT);
                 },
               ),
@@ -155,6 +160,7 @@ class NavDrawer extends StatelessWidget {
                   currentLanguage: homeController.selectedLanguage.value,
                 ).sentences.navDrawerSettings,
                 onTap: () async {
+                  Scaffold.of(context).closeDrawer();
                   final SharedPreferences prefs =
                       await SharedPreferences.getInstance();
                   homeController.syncOnStart.value =
